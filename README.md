@@ -1,2 +1,2 @@
 # chad-audio-releases
-Chad Audio – Programmdateien für automatische Updates
+Chad Audio – program files for automatic updates
